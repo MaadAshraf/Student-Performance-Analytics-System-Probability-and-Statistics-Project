@@ -1,0 +1,2 @@
+# Student-Performance-Analytics-System-Probability-and-Statistics-Project
+A Python-based Streamlit web application that analyzes student performance using statistical methods and predicts final grades through linear regression. The project includes data preprocessing, visualization, descriptive statistics, confidence intervals, probability distributions, and predictive modeling using a real-world dataset.
